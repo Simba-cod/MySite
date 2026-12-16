@@ -19,6 +19,14 @@ h2 {
   font-family:'Courier New', Courier, monospace;
 }
 
+h3 {
+  font-family:'Courier New', Courier, monospace;  
+}
+
+p {
+   font-family:'Courier New', Courier, monospace; 
+}
+
 header {
     margin-right: 10px;
     text-align: center;
@@ -46,7 +54,6 @@ main {
 }
 
 article {
-    min-height: 600px;
     background-color: rgb(244, 213, 177, 0.6);
     width: 75%;
     border-radius: 10px;
@@ -74,7 +81,7 @@ section,p {
 }
 
 aside {
-    min-height: 620px;
+    
     background-color: rgb(244, 213, 177, 0.6);
     width: 25%;
     border-radius: 10px;
